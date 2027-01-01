@@ -1,0 +1,34 @@
+country,invitation_type,offer_family,kind,name,currency,customer_facing_price,adjusted_price,base_price,price_tax_exclusive,billing_cadence,promo_end_date,duration_months,source_url,checked_at
+KR,1,Residential,subscription,Residential 100 Mbps,KRW,68000,68000,61818,,OneMonth,,,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=1&isoCountryCode=KR,2027-01-01T11:35:18Z
+KR,1,Residential,subscription,Residential Max,KRW,93000,93000,84545,,OneMonth,,,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=1&isoCountryCode=KR,2027-01-01T11:35:18Z
+KR,1,Residential,kit,Starlink Mini Kit,KRW,320000,320000,290909,,,,,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=1&isoCountryCode=KR,2027-01-01T11:35:18Z
+KR,1,Residential,kit,Standard 4 X,KRW,550000,550000,500000,,,,,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=1&isoCountryCode=KR,2027-01-01T11:35:18Z
+KR,8,Roam,subscription,Roam - 100GB,KRW,77000,77000,70000,,OneMonth,,,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=8&isoCountryCode=KR,2027-01-01T11:35:28Z
+KR,8,Roam,subscription,Roam - Unlimited,KRW,153000,153000,139091,,OneMonth,,,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=8&isoCountryCode=KR,2027-01-01T11:35:28Z
+KR,8,Roam,kit,Starlink Mini Kit,KRW,320000,320000,290909,,,,,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=8&isoCountryCode=KR,2027-01-01T11:35:28Z
+KR,8,Roam,kit,Standard 4 X,KRW,550000,550000,500000,,,,,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=8&isoCountryCode=KR,2027-01-01T11:35:28Z
+MX,1,Residential,subscription,Residential 100 Mbps,MXN,1050,1050,905.17,,OneMonth,,,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=1&isoCountryCode=MX,2027-01-01T11:35:38Z
+MX,1,Residential,subscription,Residential Max,MXN,1350,1350,1163.79,,OneMonth,,,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=1&isoCountryCode=MX,2027-01-01T11:35:38Z
+MX,1,Residential,kit,Rental Kit (Starlink V5),MXN,0,0,0,,,,,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=1&isoCountryCode=MX,2027-01-01T11:35:38Z
+MX,1,Residential,kit,Starlink Mini Kit,MXN,2999,2399,2585.34,,,2027-01-31T00:00:00+00:00,1,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=1&isoCountryCode=MX,2027-01-01T11:35:38Z
+MX,8,Roam,subscription,Roam - 100GB,MXN,950,950,818.97,,OneMonth,,,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=8&isoCountryCode=MX,2027-01-01T11:35:48Z
+MX,8,Roam,subscription,Roam - Unlimited,MXN,2150,2150,1853.45,,OneMonth,,,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=8&isoCountryCode=MX,2027-01-01T11:35:48Z
+MX,8,Roam,kit,Starlink Mini Kit,MXN,2999,2399,2585.34,,,2027-01-31T00:00:00+00:00,1,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=8&isoCountryCode=MX,2027-01-01T11:35:48Z
+ES,1,Residential,subscription,Residential 100 Mbps,EUR,35,35,28.93,,OneMonth,,,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=1&isoCountryCode=ES,2027-01-01T11:35:58Z
+ES,1,Residential,subscription,Residential 200 Mbps,EUR,45,45,37.19,,OneMonth,,,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=1&isoCountryCode=ES,2027-01-01T11:35:58Z
+ES,1,Residential,subscription,Residential Max,EUR,65,65,53.72,,OneMonth,,,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=1&isoCountryCode=ES,2027-01-01T11:35:58Z
+ES,1,Residential,kit,Rental Kit (Standard 4 X),EUR,0,0,0,,,,,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=1&isoCountryCode=ES,2027-01-01T11:35:58Z
+ES,1,Residential,kit,Rental Standard 4 X,EUR,0,0,0,,,,,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=1&isoCountryCode=ES,2027-01-01T11:35:58Z
+ES,1,Residential,kit,Rental Kit (Mini X) ,EUR,0,0,0,,,,,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=1&isoCountryCode=ES,2027-01-01T11:35:58Z
+ES,1,Residential,kit,Upfront Hardware Cost,EUR,0,0,0,,,,,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=1&isoCountryCode=ES,2027-01-01T11:35:58Z
+ES,1,Residential,kit,Standard 4 X (12-Month),EUR,0,0,0,,,,,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=1&isoCountryCode=ES,2027-01-01T11:35:58Z
+ES,1,Residential,kit,Mini + Router 3 Bundle (12-Month),EUR,0,0,0,,,,,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=1&isoCountryCode=ES,2027-01-01T11:35:58Z
+ES,1,Residential,kit,Rental Kit (Standard 4),EUR,0,0,0,,,,,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=1&isoCountryCode=ES,2027-01-01T11:35:58Z
+ES,1,Residential,kit,Rental Kit (Standard 4),EUR,0,0,0,,,,,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=1&isoCountryCode=ES,2027-01-01T11:35:58Z
+ES,1,Residential,kit,Rental Kit (Standard 4),EUR,0,0,0,,,,,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=1&isoCountryCode=ES,2027-01-01T11:35:58Z
+ES,1,Residential,kit,Starlink Mini Kit | Router Mini,EUR,199,199,164.46,,,,,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=1&isoCountryCode=ES,2027-01-01T11:35:58Z
+ES,1,Residential,kit,Standard 4 X,EUR,349,349,288.43,,,,,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=1&isoCountryCode=ES,2027-01-01T11:35:58Z
+ES,1,Residential,kit,Standard 4 X with Professional Installation,EUR,349,349,288.43,,,,,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=1&isoCountryCode=ES,2027-01-01T11:35:58Z
+ES,8,Roam,subscription,Roam - 100GB,EUR,45,45,37.19,,OneMonth,,,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=8&isoCountryCode=ES,2027-01-01T11:36:08Z
+ES,8,Roam,subscription,Roam - Unlimited,EUR,95,95,78.51,,OneMonth,,,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=8&isoCountryCode=ES,2027-01-01T11:36:08Z
+ES,8,Roam,kit,Mini X,EUR,239,239,197.52,,,,,https://starlink.com/api/webagg/v1/public/marketing/availability?invitationTypeCode=8&isoCountryCode=ES,2027-01-01T11:36:08Z

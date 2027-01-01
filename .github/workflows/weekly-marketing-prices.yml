@@ -1,0 +1,69 @@
+name: Weekly public-marketing price review
+on:
+  schedule:
+    - cron: '17 3 * * 1'
+  workflow_dispatch:
+    inputs:
+      scope:
+        description: Collection scope (full = up to 176 markets, ~1 hour)
+        type: choice
+        options:
+          - priority
+          - full
+        default: priority
+permissions:
+  contents: read
+concurrency:
+  group: starlink-public-marketing-price-collection
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout reviewed baseline
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Run collector fixture tests
+        run: python3 -B -m unittest discover -s scripts -p test_collect_marketing_prices.py
+      - name: Collect review artifact
+        env:
+          MODE: ${{ github.event_name == 'schedule' && 'full' || inputs.scope }}
+        shell: bash
+        run: |
+          mkdir -p review-output
+          args=(--types 1 8 --delay 10 --out review-output --previous data/starlink-marketing-prices-latest-reviewed.json)
+          if [[ "$MODE" == full ]]; then
+            args+=(--max-requests 352)
+          else
+            args+=(--country KR MX ES --max-requests 6)
+          fi
+          python3 -B scripts/collect_marketing_prices.py "${args[@]}"
+      - name: Summarize collection
+        if: always()
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          files=list(Path("review-output").glob("starlink-marketing-prices-*.json"))
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("## Marketing price collection (review only)\n")
+              if not files:
+                  f.write("No review artifact was generated. Inspect logs; never infer or retry blocked requests.\n")
+              else:
+                  d=json.loads(files[0].read_text())
+                  checks=d["checks"]
+                  ok=[c for c in checks if c["status"]=="ok"]
+                  f.write(f"- Market/offer checks attempted: {len(checks)}\n- Successful: {len(ok)}\n- Offer rows: {len(d['observations'])}\n- Changes against reviewed baseline: {len(d.get('changes_vs_previous',[]))}\n- Stop status: {d.get('stopped')}\n")
+                  f.write("Artifacts contain reviewed candidates, not published prices. No automatic commits or deployment.\n")
+          PY
+      - name: Retain review artifact
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: starlink-marketing-price-review
+          path: review-output/
+          if-no-files-found: warn
+          retention-days: 90
