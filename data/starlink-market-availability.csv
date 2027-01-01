@@ -1,0 +1,256 @@
+code,name,provider_map_status,map_covered,expected,has_pricing_observations,price_observation_count,latest_pricing_checked_date,roam_checkout_status,roam_checkout_checked_date,roam_checkout_source_url,source_url,checked_at
+AD,Andorra,coming_soon,False,Service date is unknown at this time,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+AE,United Arab Emirates,launched,True,,False,0,,checked_no_public_quote,2027-01-01,https://starlink.com/ae/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+AF,Afghanistan,blacklisted,False,,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+AG,Antigua & Barbuda,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/ag/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+AI,Anguilla,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+AL,Albania,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/al/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+AM,Armenia,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/am/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+AO,Angola,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+AQ,Antarctica,launched,True,,False,0,,checkout_404,2027-01-01,https://starlink.com/aq/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+AR,Argentina,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/ar/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+AS,American Samoa,launched,True,,True,3,2027-01-01,priced,2027-01-01,https://starlink.com/as/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+AT,Austria,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/at/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+AU,Australia,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/au/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+AW,Aruba,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+AX,Åland Islands,launched,True,,False,0,,checkout_404,2027-01-01,https://starlink.com/ax/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+AZ,Azerbaijan,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/az/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+BA,Bosnia & Herzegovina,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+BB,Barbados,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/bb/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+BD,Bangladesh,available,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/bd/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+BE,Belgium,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/be/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+BF,Burkina Faso,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+BG,Bulgaria,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/bg/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+BH,Bahrain,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/bh/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+BI,Burundi,launched,True,,True,1,2027-01-01,priced,2027-01-01,https://starlink.com/bi/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+BJ,Benin,available,True,,False,0,,checked_no_public_quote,2027-01-01,https://starlink.com/bj/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+BL,St. Barthélemy,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/bl/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+BM,Bermuda,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+BN,Brunei,coming_soon,False,Pending regulatory approval,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+BO,Bolivia,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/bo/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+BQ,"Bonaire, Sint Eustatius and Saba",launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/bq/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+BR,Brazil,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/br/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+BS,Bahamas,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/bs/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+BT,Bhutan,available,True,,True,1,2027-01-01,priced,2027-01-01,https://starlink.com/bt/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+BV,Bouvet Island,launched,True,,False,0,,checkout_404,2027-01-01,https://starlink.com/bv/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+BW,Botswana,launched,True,,True,1,2027-01-01,priced,2027-01-01,https://starlink.com/bw/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+BY,Belarus,blacklisted,False,,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+BZ,Belize,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+CA,Canada,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/ca/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+CC,Cocos (Keeling) Islands,launched,True,,False,0,,checkout_404,2027-01-01,https://starlink.com/cc/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+CD,Congo (DRC),launched,True,,True,1,2027-01-01,priced,2027-01-01,https://starlink.com/cd/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+CF,Central African Republic,launched,True,,False,0,,checked_no_public_quote,2027-01-01,https://starlink.com/cf/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+CG,Congo,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+CH,Switzerland,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/ch/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+CI,Côte d’Ivoire,launched,True,,False,0,,checked_no_public_quote,2027-01-01,https://starlink.com/ci/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+CK,Cook Islands,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/ck/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+CL,Chile,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/cl/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+CM,Cameroon,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+CN,China,blacklisted,False,,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+CO,Colombia,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/co/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+CR,Costa Rica,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/cr/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+CU,Cuba,coming_soon,False,,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+CV,Cabo Verde,launched,True,,True,1,2027-01-01,priced,2027-01-01,https://starlink.com/cv/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+CW,Curaçao,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/cw/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+CX,Christmas Island,launched,True,,False,0,,checkout_404,2027-01-01,https://starlink.com/cx/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+CY,Cyprus,exclude,False,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/cy/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+CZ,Czechia,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/cz/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+DE,Germany,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/de/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+DJ,Djibouti,coming_soon,False,Service date is unknown at this time,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+DK,Denmark,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/dk/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+DM,Dominica,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/dm/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+DO,Dominican Republic,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/do/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+DZ,Algeria,coming_soon,False,Service date is unknown at this time,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+EC,Ecuador,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/ec/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+EE,Estonia,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/ee/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+EG,Egypt,unknown,False,,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+EH,Western Sahara,coming_soon,False,Service date is unknown at this time,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+ER,Eritrea,coming_soon,False,Service date is unknown at this time,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+ES,Spain,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/es/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+ET,Ethiopia,coming_soon,False,Service date is unknown at this time,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+FI,Finland,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/fi/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+FJ,Fiji,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/fj/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+FK,Falkland Islands,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/fk/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+FM,Micronesia,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/fm/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+FO,Faroe Islands,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/fo/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+FR,France,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/fr/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+GA,Gabon,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+GB,United Kingdom,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/gb/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+GD,Grenada,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+GE,Georgia,exclude,False,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/ge/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+GF,French Guiana,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/gf/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+GG,Guernsey,launched,True,,False,0,,checkout_404,2027-01-01,https://starlink.com/gg/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+GH,Ghana,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/gh/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+GI,Gibraltar,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/gi/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+GL,Greenland,coming_soon,False,Service date is unknown at this time,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+GM,Gambia,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+GN,Guinea,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+GP,Guadeloupe,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/gp/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+GQ,Equatorial Guinea,launched,True,,False,0,,checkout_unavailable,2027-01-01,https://starlink.com/gq/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+GR,Greece,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/gr/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+GS,South Georgia & South Sandwich Islands,available,True,,False,0,,checkout_404,2027-01-01,https://starlink.com/gs/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+GT,Guatemala,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/gt/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+GU,Guam,launched,True,,True,3,2027-01-01,priced,2027-01-01,https://starlink.com/gu/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+GW,Guinea-Bissau,launched,True,,True,1,2027-01-01,priced,2027-01-01,https://starlink.com/gw/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+GY,Guyana,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/gy/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+HK,Hong Kong SAR,blacklisted,False,,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+HM,Heard & McDonald Islands,launched,True,,False,0,,checkout_404,2027-01-01,https://starlink.com/hm/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+HN,Honduras,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/hn/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+HR,Croatia,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/hr/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+HT,Haiti,available,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/ht/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+HU,Hungary,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/hu/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+ID,Indonesia,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/id/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+IE,Ireland,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/ie/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+IL,Israel,launched,True,,False,0,,checked_no_public_quote,2027-01-01,https://starlink.com/il/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+IM,Isle of Man,launched,True,,False,0,,checkout_404,2027-01-01,https://starlink.com/im/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+IN,India,pending_regulatory,False,,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+IO,British Indian Ocean Territory,coming_soon,False,Service date is unknown at this time,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+IQ,Iraq,launched,True,,False,0,,checked_no_public_quote,2027-01-01,https://starlink.com/iq/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+IR,Iran,coming_soon,False,,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+IS,Iceland,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/is/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+IT,Italy,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/it/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+JE,Jersey,launched,True,,False,0,,checkout_404,2027-01-01,https://starlink.com/je/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+JM,Jamaica,launched,True,,False,0,,checked_no_public_quote,2027-01-01,https://starlink.com/jm/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+JO,Jordan,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/jo/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+JP,Japan,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/jp/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+KE,Kenya,launched,True,,True,1,2027-01-01,priced,2027-01-01,https://starlink.com/ke/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+KG,Kyrgyzstan,launched,True,,True,1,2027-01-01,priced,2027-01-01,https://starlink.com/kg/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+KH,Cambodia,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+KI,Kiribati,available,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/ki/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+KM,Comoros,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+KN,St. Kitts & Nevis,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+KP,North Korea,blacklisted,False,,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+KR,South Korea,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/kr/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+KW,Kuwait,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/kw/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+KY,Cayman Islands,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/ky/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+KZ,Kazakhstan,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/kz/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+LA,Laos,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+LB,Lebanon,launched,True,,False,0,,checkout_unavailable,2027-01-01,https://starlink.com/lb/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+LC,St. Lucia,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+LI,Liechtenstein,launched,True,,False,0,,checkout_404,2027-01-01,https://starlink.com/li/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+LK,Sri Lanka,launched,True,,False,0,,checked_no_public_quote,2027-01-01,https://starlink.com/lk/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+LR,Liberia,launched,True,,False,0,,checked_no_public_quote,2027-01-01,https://starlink.com/lr/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+LS,Lesotho,launched,True,,True,1,2027-01-01,priced,2027-01-01,https://starlink.com/ls/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+LT,Lithuania,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/lt/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+LU,Luxembourg,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/lu/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+LV,Latvia,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/lv/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+LY,Libya,coming_soon,False,Service date is unknown at this time,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+MA,Morocco,unknown,False,,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+MC,Monaco,coming_soon,False,Service date is unknown at this time,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+MD,Moldova,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/md/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+ME,Montenegro,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+MF,St. Martin,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/mf/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+MG,Madagascar,launched,True,,True,1,2027-01-01,priced,2027-01-01,https://starlink.com/mg/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+MH,Marshall Islands,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/mh/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+MK,North Macedonia,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/mk/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+ML,Mali,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+MM,Myanmar,coming_soon,False,Service date is unknown at this time,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+MN,Mongolia,launched,True,,True,1,2027-01-01,priced,2027-01-01,https://starlink.com/mn/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+MO,Macao SAR,blacklisted,False,,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+MP,Northern Mariana Islands,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/mp/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+MQ,Martinique,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/mq/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+MR,Mauritania,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+MS,Montserrat,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/ms/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+MT,Malta,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/mt/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+MU,Mauritius,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+MV,Maldives,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/mv/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+MW,Malawi,available,True,,False,0,,checked_no_public_quote,2027-01-01,https://starlink.com/mw/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+MX,Mexico,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/mx/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+MY,Malaysia,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/my/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+MZ,Mozambique,launched,True,,True,1,2027-01-01,priced,2027-01-01,https://starlink.com/mz/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+NA,Namibia,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+NC,New Caledonia,coming_soon,False,Service date is unknown at this time,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+NE,Niger,launched,True,,True,1,2027-01-01,priced,2027-01-01,https://starlink.com/ne/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+NF,Norfolk Island,launched,True,,False,0,,checkout_404,2027-01-01,https://starlink.com/nf/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+NG,Nigeria,launched,True,,False,0,,checked_no_public_quote,2027-01-01,https://starlink.com/ng/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+NI,Nicaragua,coming_soon,False,Service date is unknown at this time,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+NL,Netherlands,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/nl/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+NO,Norway,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/no/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+NP,Nepal,unknown,False,,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+NR,Nauru,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/nr/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+NU,Niue,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/nu/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+NZ,New Zealand,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/nz/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+OM,Oman,launched,True,,False,0,,checked_no_public_quote,2027-01-01,https://starlink.com/om/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+PA,Panama,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/pa/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+PE,Peru,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/pe/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+PF,French Polynesia,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+PG,Papua New Guinea,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/pg/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+PH,Philippines,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/ph/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+PK,Pakistan,pending_regulatory,False,,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+PL,Poland,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/pl/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+PM,St. Pierre & Miquelon,available,True,,False,0,,checkout_404,2027-01-01,https://starlink.com/pm/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+PN,Pitcairn Islands,launched,True,,False,0,,checkout_404,2027-01-01,https://starlink.com/pn/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+PR,Puerto Rico,launched,True,,True,3,2027-01-01,priced,2027-01-01,https://starlink.com/pr/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+PS,Palestinian Authority,coming_soon,False,Service date is unknown at this time,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+PT,Portugal,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/pt/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+PW,Palau,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+PY,Paraguay,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/py/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+QA,Qatar,available,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/qa/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+RE,Réunion,launched,True,,True,1,2027-01-01,priced,2027-01-01,https://starlink.com/re/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+RO,Romania,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/ro/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+RS,Serbia,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+RU,Russia,blacklisted,False,,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+RW,Rwanda,launched,True,,True,1,2027-01-01,priced,2027-01-01,https://starlink.com/rw/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+SA,Saudi Arabia,coming_soon,False,Pending regulatory approval,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+SB,Solomon Islands,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/sb/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+SC,Seychelles,launched,True,,True,1,2027-01-01,priced,2027-01-01,https://starlink.com/sc/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+SD,Sudan,coming_soon,False,Service date is unknown at this time,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+SE,Sweden,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/se/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+SG,Singapore,launched,True,,False,0,,checked_no_public_quote,2027-01-01,https://starlink.com/sg/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+SH,"St Helena, Ascension, Tristan da Cunha",launched,True,,False,0,,checkout_404,2027-01-01,https://starlink.com/sh/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+SI,Slovenia,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/si/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+SJ,Svalbard & Jan Mayen,launched,True,,False,0,,checkout_404,2027-01-01,https://starlink.com/sj/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+SK,Slovakia,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/sk/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+SL,Sierra Leone,launched,True,,True,1,2027-01-01,priced,2027-01-01,https://starlink.com/sl/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+SM,San Marino,coming_soon,False,Service date is unknown at this time,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+SN,Senegal,launched,True,,True,1,2027-01-01,priced,2027-01-01,https://starlink.com/sn/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+SO,Somalia,launched,True,,True,1,2027-01-01,priced,2027-01-01,https://starlink.com/so/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+SR,Suriname,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+SS,South Sudan,launched,True,,True,1,2027-01-01,priced,2027-01-01,https://starlink.com/ss/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+ST,São Tomé & Príncipe,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/st/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+SV,El Salvador,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/sv/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+SX,Sint Maarten,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/sx/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+SY,Syria,blacklisted,False,,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+SZ,Eswatini,launched,True,,True,1,2027-01-01,priced,2027-01-01,https://starlink.com/sz/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+TC,Turks & Caicos Islands,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/tc/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+TD,Chad,launched,True,,True,1,2027-01-01,priced,2027-01-01,https://starlink.com/td/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+TF,French Southern Territories,coming_soon,False,Service date is unknown at this time,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+TG,Togo,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+TH,Thailand,pending_regulatory,False,,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+TJ,Tajikistan,launched,True,,True,1,2027-01-01,priced,2027-01-01,https://starlink.com/tj/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+TK,Tokelau,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+TL,Timor-Leste,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/tl/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+TM,Turkmenistan,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+TN,Tunisia,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+TO,Tonga,launched,True,,True,1,2027-01-01,priced,2027-01-01,https://starlink.com/to/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+TR,Türkiye,coming_soon,False,Pending regulatory approval,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+TT,Trinidad & Tobago,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/tt/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+TV,Tuvalu,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/tv/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+TW,Taiwan,coming_soon,False,Service date is unknown at this time,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+TZ,Tanzania,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+UA,Ukraine,exclude,False,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/ua/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+UG,Uganda,launched,True,,False,0,,checked_no_public_quote,2027-01-01,https://starlink.com/ug/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+UM,U.S. Outlying Islands,available,True,,False,0,,checkout_404,2027-01-01,https://starlink.com/um/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+US,United States,launched,True,,True,6,2027-01-01,priced,2027-01-01,https://starlink.com/us/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+UY,Uruguay,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/uy/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+UZ,Uzbekistan,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+VA,Vatican City,coming_soon,False,Service date is unknown at this time,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+VC,St. Vincent & Grenadines,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/vc/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+VE,Venezuela,launched,True,,False,0,,checkout_404,2027-01-01,https://starlink.com/ve/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+VG,British Virgin Islands,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+VI,U.S. Virgin Islands,launched,True,,True,3,2027-01-01,priced,2027-01-01,https://starlink.com/vi/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+VN,Vietnam,launched,True,,False,0,,checked_no_public_quote,2027-01-01,https://starlink.com/vn/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+VU,Vanuatu,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/vu/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+WF,Wallis & Futuna,coming_soon,False,Starting in 2027,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+WS,Samoa,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/ws/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+XA,,coming_soon,False,Service date is unknown at this time,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+XC,,coming_soon,False,Service date is unknown at this time,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+XJ,,coming_soon,False,Starting in 2024,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+XK,Kosovo,launched,True,,True,2,2027-01-01,priced,2027-01-01,https://starlink.com/xk/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+XO,,coming_soon,False,Sold Out,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+XS,,unknown,False,,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+YE,Yemen,available,True,,True,1,2027-01-01,priced,2027-01-01,https://starlink.com/ye/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+YT,Mayotte,launched,True,,True,1,2027-01-01,priced,2027-01-01,https://starlink.com/yt/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+ZA,South Africa,coming_soon,False,Service date is unknown at this time,False,0,,not_verified,,,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+ZM,Zambia,launched,True,,True,1,2027-01-01,priced,2027-01-01,https://starlink.com/zm/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
+ZW,Zimbabwe,launched,True,,False,0,,checked_no_public_quote,2027-01-01,https://starlink.com/zw/roam/order,https://api.starlink.com/public-files/availability.json,2027-01-01T11:30:17Z
