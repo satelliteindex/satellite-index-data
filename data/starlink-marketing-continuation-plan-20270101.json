@@ -1,0 +1,683 @@
+{
+  "schema_version": 1,
+  "scope": "Continuation of 2027-01-01 partial marketing candidate. Excludes every previously attempted pair, including LB Residential HTTP422. No retries or history replacement.",
+  "previous_partial": "data/starlink-marketing-prices-partial-20270101T120822Z.json",
+  "requests": [
+    {
+      "country": "LB",
+      "invitation_type": 8
+    },
+    {
+      "country": "LI",
+      "invitation_type": 1
+    },
+    {
+      "country": "LI",
+      "invitation_type": 8
+    },
+    {
+      "country": "LK",
+      "invitation_type": 1
+    },
+    {
+      "country": "LK",
+      "invitation_type": 8
+    },
+    {
+      "country": "LR",
+      "invitation_type": 1
+    },
+    {
+      "country": "LR",
+      "invitation_type": 8
+    },
+    {
+      "country": "LS",
+      "invitation_type": 1
+    },
+    {
+      "country": "LS",
+      "invitation_type": 8
+    },
+    {
+      "country": "LT",
+      "invitation_type": 1
+    },
+    {
+      "country": "LT",
+      "invitation_type": 8
+    },
+    {
+      "country": "LU",
+      "invitation_type": 1
+    },
+    {
+      "country": "LU",
+      "invitation_type": 8
+    },
+    {
+      "country": "LV",
+      "invitation_type": 1
+    },
+    {
+      "country": "LV",
+      "invitation_type": 8
+    },
+    {
+      "country": "MD",
+      "invitation_type": 1
+    },
+    {
+      "country": "MD",
+      "invitation_type": 8
+    },
+    {
+      "country": "MF",
+      "invitation_type": 1
+    },
+    {
+      "country": "MF",
+      "invitation_type": 8
+    },
+    {
+      "country": "MG",
+      "invitation_type": 1
+    },
+    {
+      "country": "MG",
+      "invitation_type": 8
+    },
+    {
+      "country": "MH",
+      "invitation_type": 1
+    },
+    {
+      "country": "MH",
+      "invitation_type": 8
+    },
+    {
+      "country": "MK",
+      "invitation_type": 1
+    },
+    {
+      "country": "MK",
+      "invitation_type": 8
+    },
+    {
+      "country": "MN",
+      "invitation_type": 1
+    },
+    {
+      "country": "MN",
+      "invitation_type": 8
+    },
+    {
+      "country": "MP",
+      "invitation_type": 1
+    },
+    {
+      "country": "MP",
+      "invitation_type": 8
+    },
+    {
+      "country": "MQ",
+      "invitation_type": 1
+    },
+    {
+      "country": "MQ",
+      "invitation_type": 8
+    },
+    {
+      "country": "MS",
+      "invitation_type": 1
+    },
+    {
+      "country": "MS",
+      "invitation_type": 8
+    },
+    {
+      "country": "MT",
+      "invitation_type": 1
+    },
+    {
+      "country": "MT",
+      "invitation_type": 8
+    },
+    {
+      "country": "MV",
+      "invitation_type": 1
+    },
+    {
+      "country": "MV",
+      "invitation_type": 8
+    },
+    {
+      "country": "MW",
+      "invitation_type": 1
+    },
+    {
+      "country": "MW",
+      "invitation_type": 8
+    },
+    {
+      "country": "MX",
+      "invitation_type": 1
+    },
+    {
+      "country": "MX",
+      "invitation_type": 8
+    },
+    {
+      "country": "MY",
+      "invitation_type": 1
+    },
+    {
+      "country": "MY",
+      "invitation_type": 8
+    },
+    {
+      "country": "MZ",
+      "invitation_type": 1
+    },
+    {
+      "country": "MZ",
+      "invitation_type": 8
+    },
+    {
+      "country": "NE",
+      "invitation_type": 1
+    },
+    {
+      "country": "NE",
+      "invitation_type": 8
+    },
+    {
+      "country": "NF",
+      "invitation_type": 1
+    },
+    {
+      "country": "NF",
+      "invitation_type": 8
+    },
+    {
+      "country": "NG",
+      "invitation_type": 1
+    },
+    {
+      "country": "NG",
+      "invitation_type": 8
+    },
+    {
+      "country": "NL",
+      "invitation_type": 1
+    },
+    {
+      "country": "NL",
+      "invitation_type": 8
+    },
+    {
+      "country": "NO",
+      "invitation_type": 1
+    },
+    {
+      "country": "NO",
+      "invitation_type": 8
+    },
+    {
+      "country": "NR",
+      "invitation_type": 1
+    },
+    {
+      "country": "NR",
+      "invitation_type": 8
+    },
+    {
+      "country": "NU",
+      "invitation_type": 1
+    },
+    {
+      "country": "NU",
+      "invitation_type": 8
+    },
+    {
+      "country": "NZ",
+      "invitation_type": 1
+    },
+    {
+      "country": "NZ",
+      "invitation_type": 8
+    },
+    {
+      "country": "OM",
+      "invitation_type": 1
+    },
+    {
+      "country": "OM",
+      "invitation_type": 8
+    },
+    {
+      "country": "PA",
+      "invitation_type": 1
+    },
+    {
+      "country": "PA",
+      "invitation_type": 8
+    },
+    {
+      "country": "PE",
+      "invitation_type": 1
+    },
+    {
+      "country": "PE",
+      "invitation_type": 8
+    },
+    {
+      "country": "PG",
+      "invitation_type": 1
+    },
+    {
+      "country": "PG",
+      "invitation_type": 8
+    },
+    {
+      "country": "PH",
+      "invitation_type": 1
+    },
+    {
+      "country": "PH",
+      "invitation_type": 8
+    },
+    {
+      "country": "PL",
+      "invitation_type": 1
+    },
+    {
+      "country": "PL",
+      "invitation_type": 8
+    },
+    {
+      "country": "PM",
+      "invitation_type": 1
+    },
+    {
+      "country": "PM",
+      "invitation_type": 8
+    },
+    {
+      "country": "PN",
+      "invitation_type": 1
+    },
+    {
+      "country": "PN",
+      "invitation_type": 8
+    },
+    {
+      "country": "PR",
+      "invitation_type": 1
+    },
+    {
+      "country": "PR",
+      "invitation_type": 8
+    },
+    {
+      "country": "PT",
+      "invitation_type": 1
+    },
+    {
+      "country": "PT",
+      "invitation_type": 8
+    },
+    {
+      "country": "PY",
+      "invitation_type": 1
+    },
+    {
+      "country": "PY",
+      "invitation_type": 8
+    },
+    {
+      "country": "QA",
+      "invitation_type": 1
+    },
+    {
+      "country": "QA",
+      "invitation_type": 8
+    },
+    {
+      "country": "RE",
+      "invitation_type": 1
+    },
+    {
+      "country": "RE",
+      "invitation_type": 8
+    },
+    {
+      "country": "RO",
+      "invitation_type": 1
+    },
+    {
+      "country": "RO",
+      "invitation_type": 8
+    },
+    {
+      "country": "RW",
+      "invitation_type": 1
+    },
+    {
+      "country": "RW",
+      "invitation_type": 8
+    },
+    {
+      "country": "SB",
+      "invitation_type": 1
+    },
+    {
+      "country": "SB",
+      "invitation_type": 8
+    },
+    {
+      "country": "SC",
+      "invitation_type": 1
+    },
+    {
+      "country": "SC",
+      "invitation_type": 8
+    },
+    {
+      "country": "SE",
+      "invitation_type": 1
+    },
+    {
+      "country": "SE",
+      "invitation_type": 8
+    },
+    {
+      "country": "SG",
+      "invitation_type": 1
+    },
+    {
+      "country": "SG",
+      "invitation_type": 8
+    },
+    {
+      "country": "SH",
+      "invitation_type": 1
+    },
+    {
+      "country": "SH",
+      "invitation_type": 8
+    },
+    {
+      "country": "SI",
+      "invitation_type": 1
+    },
+    {
+      "country": "SI",
+      "invitation_type": 8
+    },
+    {
+      "country": "SJ",
+      "invitation_type": 1
+    },
+    {
+      "country": "SJ",
+      "invitation_type": 8
+    },
+    {
+      "country": "SK",
+      "invitation_type": 1
+    },
+    {
+      "country": "SK",
+      "invitation_type": 8
+    },
+    {
+      "country": "SL",
+      "invitation_type": 1
+    },
+    {
+      "country": "SL",
+      "invitation_type": 8
+    },
+    {
+      "country": "SN",
+      "invitation_type": 1
+    },
+    {
+      "country": "SN",
+      "invitation_type": 8
+    },
+    {
+      "country": "SO",
+      "invitation_type": 1
+    },
+    {
+      "country": "SO",
+      "invitation_type": 8
+    },
+    {
+      "country": "SS",
+      "invitation_type": 1
+    },
+    {
+      "country": "SS",
+      "invitation_type": 8
+    },
+    {
+      "country": "ST",
+      "invitation_type": 1
+    },
+    {
+      "country": "ST",
+      "invitation_type": 8
+    },
+    {
+      "country": "SV",
+      "invitation_type": 1
+    },
+    {
+      "country": "SV",
+      "invitation_type": 8
+    },
+    {
+      "country": "SX",
+      "invitation_type": 1
+    },
+    {
+      "country": "SX",
+      "invitation_type": 8
+    },
+    {
+      "country": "SZ",
+      "invitation_type": 1
+    },
+    {
+      "country": "SZ",
+      "invitation_type": 8
+    },
+    {
+      "country": "TC",
+      "invitation_type": 1
+    },
+    {
+      "country": "TC",
+      "invitation_type": 8
+    },
+    {
+      "country": "TD",
+      "invitation_type": 1
+    },
+    {
+      "country": "TD",
+      "invitation_type": 8
+    },
+    {
+      "country": "TJ",
+      "invitation_type": 1
+    },
+    {
+      "country": "TJ",
+      "invitation_type": 8
+    },
+    {
+      "country": "TL",
+      "invitation_type": 1
+    },
+    {
+      "country": "TL",
+      "invitation_type": 8
+    },
+    {
+      "country": "TO",
+      "invitation_type": 1
+    },
+    {
+      "country": "TO",
+      "invitation_type": 8
+    },
+    {
+      "country": "TT",
+      "invitation_type": 1
+    },
+    {
+      "country": "TT",
+      "invitation_type": 8
+    },
+    {
+      "country": "TV",
+      "invitation_type": 1
+    },
+    {
+      "country": "TV",
+      "invitation_type": 8
+    },
+    {
+      "country": "UA",
+      "invitation_type": 1
+    },
+    {
+      "country": "UA",
+      "invitation_type": 8
+    },
+    {
+      "country": "UG",
+      "invitation_type": 1
+    },
+    {
+      "country": "UG",
+      "invitation_type": 8
+    },
+    {
+      "country": "UM",
+      "invitation_type": 1
+    },
+    {
+      "country": "UM",
+      "invitation_type": 8
+    },
+    {
+      "country": "US",
+      "invitation_type": 1
+    },
+    {
+      "country": "US",
+      "invitation_type": 8
+    },
+    {
+      "country": "UY",
+      "invitation_type": 1
+    },
+    {
+      "country": "UY",
+      "invitation_type": 8
+    },
+    {
+      "country": "VC",
+      "invitation_type": 1
+    },
+    {
+      "country": "VC",
+      "invitation_type": 8
+    },
+    {
+      "country": "VE",
+      "invitation_type": 1
+    },
+    {
+      "country": "VE",
+      "invitation_type": 8
+    },
+    {
+      "country": "VI",
+      "invitation_type": 1
+    },
+    {
+      "country": "VI",
+      "invitation_type": 8
+    },
+    {
+      "country": "VN",
+      "invitation_type": 1
+    },
+    {
+      "country": "VN",
+      "invitation_type": 8
+    },
+    {
+      "country": "VU",
+      "invitation_type": 1
+    },
+    {
+      "country": "VU",
+      "invitation_type": 8
+    },
+    {
+      "country": "WS",
+      "invitation_type": 1
+    },
+    {
+      "country": "WS",
+      "invitation_type": 8
+    },
+    {
+      "country": "XK",
+      "invitation_type": 1
+    },
+    {
+      "country": "XK",
+      "invitation_type": 8
+    },
+    {
+      "country": "YE",
+      "invitation_type": 1
+    },
+    {
+      "country": "YE",
+      "invitation_type": 8
+    },
+    {
+      "country": "YT",
+      "invitation_type": 1
+    },
+    {
+      "country": "YT",
+      "invitation_type": 8
+    },
+    {
+      "country": "ZM",
+      "invitation_type": 1
+    },
+    {
+      "country": "ZM",
+      "invitation_type": 8
+    },
+    {
+      "country": "ZW",
+      "invitation_type": 1
+    },
+    {
+      "country": "ZW",
+      "invitation_type": 8
+    }
+  ]
+}

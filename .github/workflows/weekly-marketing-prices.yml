@@ -5,11 +5,12 @@ on:
   workflow_dispatch:
     inputs:
       scope:
-        description: Collection scope (full = up to 176 markets, ~1 hour)
+        description: Collection scope (remaining = 169 unattempted pairs from Jan 1; full ~1 hour)
         type: choice
         options:
           - priority
           - full
+          - remaining
         default: priority
 permissions:
   contents: read
@@ -36,6 +37,8 @@ jobs:
           args=(--types 1 8 --delay 10 --out review-output --previous data/starlink-marketing-prices-latest-reviewed.json)
           if [[ "$MODE" == full ]]; then
             args+=(--max-requests 352)
+          elif [[ "$MODE" == remaining ]]; then
+            args+=(--request-plan data/starlink-marketing-continuation-plan-20270101.json --max-requests 169)
           else
             args+=(--country KR MX ES --max-requests 6)
           fi

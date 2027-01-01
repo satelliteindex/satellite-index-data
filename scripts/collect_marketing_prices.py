@@ -2,7 +2,7 @@
 
 This is an opt-in review tool, not a production integration or checkout scraper.
 Read robots directives at every run, one request at a time, >=10-second gap.
-Stop on 403/429 or unexpected redirects/errors; no retries or evasion.
+Stop on denied/throttled access or unexpected errors; record local 404/422 without retrying.
 Only save selected factual price fields, never full JSON or product IDs.
 """
 import argparse, csv, json, re, time, math, os, sys, tempfile
@@ -73,14 +73,31 @@ def comparison(old,new):
             diff={f:[a[0][f],b[0][f]] for f in fields if a[0][f]!=b[0][f]}
             if diff:changes.append({"identity":k,"change":"observed_field_change","fields":diff})
     return changes
+def request_pairs(inv,args):
+    codes_allowed={x["code"] for x in inv["countries"] if x["provider_map_status"] in ("launched","available","exclude")}
+    if args.request_plan:
+        if args.country or args.start!=0:raise ValueError("Request plan cannot be combined with country/start")
+        manifest=json.loads(args.request_plan.read_text(encoding="utf-8"))
+        pairs=[(r["country"],r["invitation_type"]) for r in manifest["requests"]]
+        if not pairs or len(pairs)!=len(set(pairs)) or any(c not in codes_allowed or t not in TYPES for c,t in pairs):raise ValueError("Invalid or duplicate request-plan entries")
+        return pairs[:args.max_requests]
+    codes=args.country or sorted(codes_allowed)
+    if len(set(codes))!=len(codes) or any(x not in codes_allowed for x in codes):raise ValueError("Use unique covered/split inventory codes")
+    pairs=[(c,t) for c in codes for t in args.types]
+    if args.start<0 or args.start>=len(pairs):raise ValueError("Invalid start offset")
+    return pairs[args.start:args.start+args.max_requests]
+
+def local_unprocessable(error):
+    """A 404/422 only is a local unknown; explicit access denial still stops the run."""
+    if not isinstance(error,HTTPError) or error.code not in (404,422):return False
+    # Never retain or print the error body. Respect explicit denial/limits even on mislabeled HTTP responses.
+    try:body=error.read(16384).decode("utf-8",errors="replace").lower()
+    except (OSError,AttributeError):return False
+    return not any(token in body for token in ("access denied","access forbidden","forbidden","captcha","rate limit","too many requests","request blocked","bot protection","not authorized","unauthorized"))
+
 def run(args):
     inv=json.loads(args.inventory.read_text(encoding="utf-8"))
-    code_set={x["code"] for x in inv["countries"] if x["provider_map_status"] in ("launched","available","exclude")}
-    codes=args.country or sorted(code_set)
-    if len(set(codes))!=len(codes) or any(x not in code_set for x in codes):raise ValueError("Use unique covered/split inventory codes")
-    requests=[(c,t) for c in codes for t in args.types]
-    if args.start<0 or args.start>=len(requests):raise ValueError("Invalid start offset")
-    requests=requests[args.start:args.start+args.max_requests]
+    requests=request_pairs(inv,args)
     args.out.mkdir(parents=True,exist_ok=True)
     lock=Path(tempfile.gettempdir())/"satelliteindex-starlink-marketing-collector.lock"
     fd=os.open(lock,os.O_CREAT|os.O_EXCL|os.O_WRONLY)
@@ -112,7 +129,7 @@ def run(args):
                 status=f"http_{e.code}" if isinstance(e,HTTPError) else "request_or_schema_error"
                 checks.append({"country":code,"invitation_type":typ,"source_url":url,"checked_at":stamp,"status":status,
                               "retry_after":e.headers.get("Retry-After") if isinstance(e,HTTPError) else None})
-                if isinstance(e,HTTPError) and e.code==404:continue
+                if local_unprocessable(e):continue
                 stop=status
                 break
         output={"schema_version":1,"generated_at":utc(),"scope":"Provider public marketing list prices; no checkout, shipping, tax conclusion, kit-plan combinations, or referral eligibility inferred.","request_delay_seconds":delay,"checks":checks,"observations":rows,"stopped":stop}
@@ -128,7 +145,7 @@ def run(args):
     finally:lock.unlink()
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("--inventory",type=Path,default=Path(__file__).resolve().parents[1]/"data/starlink-market-availability.json")
-    p.add_argument("--country",nargs="+");p.add_argument("--types",type=int,nargs="+",choices=list(TYPES),default=[1,8])
+    p.add_argument("--request-plan",type=Path);p.add_argument("--country",nargs="+");p.add_argument("--types",type=int,nargs="+",choices=list(TYPES),default=[1,8])
     p.add_argument("--start",type=int,default=0);p.add_argument("--max-requests",type=int,default=6)
     p.add_argument("--delay",type=float,default=10);p.add_argument("--out",type=Path,required=True);p.add_argument("--previous",type=Path)
     a=p.parse_args()

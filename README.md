@@ -4,7 +4,7 @@ Public, non-secret pricing snapshots and Year-1 calculation methodology publishe
 
 > **Independence notice:** Satellite Index is an independent buyer research project and is not affiliated with, endorsed by, or sponsored by SpaceX or Starlink.
 
-**Jump to:** [All 140 market prices](#all-140-country-and-territory-prices-2027-01-01) · [Download pricing CSV](data/starlink-pricing-snapshots.csv) · [Download pricing JSON](data/starlink-pricing-snapshots.json) · [Availability CSV](data/starlink-market-availability.csv) · [Availability JSON](data/starlink-market-availability.json)
+**Jump to:** [All advertised hardware prices: Mini, Standard, Mini X, rental and other offers (partial)](HARDWARE-PRICES.md) · [All 140 market prices](#all-140-country-and-territory-prices-2027-01-01) · [Download pricing CSV](data/starlink-pricing-snapshots.csv) · [Download pricing JSON](data/starlink-pricing-snapshots.json) · [Availability CSV](data/starlink-market-availability.csv) · [Availability JSON](data/starlink-market-availability.json)
 
 ## All 140 country and territory prices (2027-01-01)
 
@@ -195,15 +195,17 @@ Price data comes from localized public Starlink checkout and separately classifi
 - Inventory `provider_map_status`, `map_covered`, `roam_checkout_status`, `roam_checkout_checked_date`, `roam_checkout_source_url`: map and order page results are independent. `not_verified` represents a market not checked in this run.
 
 
-## Residential and Roam marketing list-price pilot
+## Residential and Roam marketing list-price research
 
 Separate from the checkout sample dataset, the [latest reviewed marketing JSON](data/starlink-marketing-prices-latest-reviewed.json) and [CSV](data/starlink-marketing-prices-latest-reviewed.csv) contain 33 observations across South Korea, Mexico and Spain, sourced from the provider's public regional marketing endpoint. The marketing feed's invitation types 1 (Residential) and 8 (Roam) enumerate independently advertised subscriptions, hardware and data blocks. These fields do **not** establish an address-specific checkout total, kit/plan compatibility, rental terms, shipping, activation fees, taxes, or referral eligibility.
+
+The first worldwide collection [partial JSON](data/starlink-marketing-prices-partial-20270101T120822Z.json) / [CSV](data/starlink-marketing-prices-partial-20270101T120822Z.csv) retained **772 factual offer rows**, from 91 markets checked for both service families and 87 markets with observed prices. It stopped on HTTP 422 for Lebanon Residential; that check is unknown, not evidence of unavailability. The archive is immutable and partial, not a replacement for the three-market latest-reviewed baseline. The [country-by-country hardware price table](HARDWARE-PRICES.md) presents **all 436 advertised hardware listings** in the partial archive, including Mini, Mini X, Standard, rental and installation-named variants, without implying compatibility or outright purchase terms.
 
 The exact `customer_facing_price`, `adjusted_price`, `base_price`, `price_tax_exclusive`, `billing_cadence`, `promo_end_date` and `duration_months` are stored verbatim where present. Null means not stated. A displayed zero rental or upfront hardware price is not a promise of free ownership. Duplicate product names can be separate provider listings and are excluded from automatic change matching where ambiguous. The Mexico Mini marketing figure differs from the pre-address checkout sample; both source types are retained without blending them.
 
 ### Weekly collection (review-only)
 
-The GitHub Actions workflow schedules Monday 03:17 UTC, or can be triggered manually with a six-request priority pilot or full scope. It produces dated downloadable artifacts, not a commit or website deployment. The standard runner is given a read-only repository token, no credentials or secrets, a non-overlapping concurrency group, and a 90-minute timeout. It rechecks the provider's robots rules and uses at least 10 seconds between public requests; an access denial, throttle, redirect, or unexpected schema stops collection, and a 404 is recorded without retrying. A complete 352-request pass takes roughly an hour. Hosted-runner access is not yet verified; if denied, do not bypass.
+The GitHub Actions workflow schedules Monday 03:17 UTC, or can be triggered manually with a six-request priority pilot, full scope, or bounded January 1 continuation (169 previously unattempted country/type pairs; no retry of Lebanon Residential or any previously attempted pair). It produces dated downloadable artifacts, not a commit or website deployment. The standard runner is given a read-only repository token, no credentials or secrets, a non-overlapping concurrency group, and a 90-minute timeout. It rechecks the provider's robots rules and uses at least 10 seconds between public requests; an access denial, throttle, redirect, or unexpected schema stops collection, and an individual HTTP 404 or HTTP 422 is recorded as unknown without retrying, continuing only unrelated requests. An actual access denial still stops the entire run. A complete 352-request pass takes roughly an hour. Hosted-runner access is not yet verified; if denied, do not bypass.
 
 Local review example (avoid concurrent collection on another machine while the workflow is active):
 
